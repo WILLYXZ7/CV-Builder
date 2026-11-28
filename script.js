@@ -7,10 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const GABI_TEMPLATE_HTML = `
         <header class="cv-header">
-            <div class="qr-code-container">
-                <span class="qr-text">Gostaria de ver este currículo de outra maneira? Escaneie para abrir a versão online interativa e experimentar o portfólio completo!</span>
-                <img id="qr-code" src="" alt="QR Code Currículo Web">
-            </div>
             <div class="header-intro animate-slide-down">
                 <div class="name-badge-wrapper">
                     <h1 id="user-name">Gabriela Lacorth Prado</h1>
@@ -251,10 +247,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const GENERIC_TEMPLATE_HTML = `
         <header class="cv-header">
-            <div class="qr-code-container">
-                <span class="qr-text">Gostaria de ver este currículo de outra maneira? Escaneie para abrir a versão online interativa e experimentar o portfólio completo!</span>
-                <img id="qr-code" src="" alt="QR Code Currículo Web">
-            </div>
             <div class="header-intro animate-slide-down">
                 <div class="name-badge-wrapper">
                     <h1 id="user-name">Usuário Padrão</h1>
@@ -416,15 +408,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const cvGrid = cvContent.querySelector('.cv-grid');
     const portfolioIcon = viewModeToggleBtn.querySelector('.portfolio-icon');
     const cvIcon = viewModeToggleBtn.querySelector('.cv-icon');
-    const qrCodeImg = document.getElementById('qr-code');
 
     let supabase = null;
     if (SUPABASE_URL !== 'SEU_SUPABASE_URL' && SUPABASE_ANON_KEY !== 'SUA_SUPABASE_ANON_KEY') {
         supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-    }
-
-    if (qrCodeImg) {
-        qrCodeImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(window.location.href)}`;
     }
 
     viewModeToggleBtn.style.display = 'none';

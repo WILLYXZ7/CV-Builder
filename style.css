@@ -1321,10 +1321,6 @@ a.contact-item:hover {
     }
 }
 
-.qr-code-container {
-    display: none;
-}
-
 }
 
 .portfolio-placeholder {
@@ -1524,35 +1520,6 @@ a.contact-item:hover {
     .portfolio-section,
     .metrics-dashboard {
         display: none !important;
-    }
-
-    .qr-code-container {
-        display: flex !important;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 0.35rem;
-        position: absolute;
-        bottom: 0;
-        right: 0;
-        max-width: 140px;
-    }
-
-    .qr-text {
-        font-size: 6pt !important;
-        line-height: 1.25 !important;
-        color: var(--text-muted) !important;
-        font-weight: 500 !important;
-        text-align: center !important;
-    }
-
-    #qr-code {
-        width: 60pt;
-        height: 60pt;
-        border: 1px solid #cbd5e1 !important;
-        border-radius: 6px;
-        padding: 3px;
-        background: #ffffff !important;
     }
 
     .editable-active {
